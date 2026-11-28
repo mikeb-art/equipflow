@@ -1,4 +1,4 @@
-*Previous 24 hrs maintenance: Thu Nov 26* (from Durst Analytics)
+*Previous 24 hrs maintenance: Fri Nov 27* (from Durst Analytics)
 
 *CA*
 • Nothing put off or open
@@ -7,9 +7,7 @@
 • Nothing put off or open
 
 *MX*
-• P5-350 - MX: No purge before work at 02:00 (purged 07:05)
-• P5 Tex-1 - MX: No purge before work at 00:00 (purged 06:32)
-• P5 Tex-2 - MX: No nozzle check after startup at 21:00
+• Nothing put off or open
 
 Details and close-out: https://equipflow-lemon.vercel.app/printer-maintenance/
 
