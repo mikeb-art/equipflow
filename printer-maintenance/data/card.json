@@ -1,10 +1,11 @@
 {
+ "text": "*No purge in 24 hrs on Tue Dec 1*\n*MX* <users/100639998660371440140>: Rhotex 325-2 (last purge Nov 30 06:19)\ncc <users/112042970564499422793>",
  "cardsV2": [
   {
    "cardId": "printer-maintenance-daily",
    "card": {
     "header": {
-     "title": "Previous 24 hrs maintenance: Mon Nov 30",
+     "title": "Previous 24 hrs maintenance: Tue Dec 1",
      "subtitle": "From Durst Analytics and the Maintenance Log"
     },
     "sections": [
@@ -13,7 +14,7 @@
       "widgets": [
        {
         "image": {
-         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/printers-20261201135104.png",
+         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/printers-20261202135117.png",
          "altText": "Printer status yesterday: purge, nozzle check and put-off tasks per printer, green on time, amber late, red missed"
         }
        },
@@ -56,17 +57,17 @@
       "widgets": [
        {
         "textParagraph": {
-         "text": "<b>CA</b><br>\u2022 P5 Tex - CA: Purged 12:00, 121 hrs after the last one; Purge 12:00, after work started at 09:00"
+         "text": "<b>CA</b><br>\u2022 P5 Tex - CA: No purge before work at 09:00"
         }
        },
        {
         "textParagraph": {
-         "text": "<b>PA</b><br>\u2022 Nothing put off or open"
+         "text": "<b>PA</b><br>\u2022 P5-350 - PA: Over 24 hrs without a nozzle check (last one Nov 30 10:26); No nozzle check after startup at 09:00"
         }
        },
        {
         "textParagraph": {
-         "text": "<b>MX</b><br>\u2022 Nothing put off or open"
+         "text": "<b>MX</b><br>\u2022 Rhotex 325-2 - MX: Over 24 hrs without a purge (last one Nov 30 06:19); Purge put off, no purge ran<br>\u2022 P5-350 - MX: Purge put off, no purge ran"
         }
        }
       ]
@@ -76,13 +77,13 @@
       "widgets": [
        {
         "image": {
-         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/other-20261201135104.png",
-         "altText": "Other maintenance up to date by location: CA weekly & longer 100%, PA weekly & longer 100%, MX daily & every shift 100%, weekly & longer 97%"
+         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/other-20261202135117.png",
+         "altText": "Other maintenance up to date by location: CA weekly & longer 100%, PA weekly & longer 100%, MX daily & every shift 0%, weekly & longer 97%"
         }
        },
        {
         "textParagraph": {
-         "text": "<b>CA</b>: Weekly &amp; longer 100% (20 of 20)<br><b>PA</b>: Weekly &amp; longer 100% (22 of 22)<br><b>MX</b>: Daily &amp; every shift 100% (17 of 17)<br>&nbsp;&nbsp;&nbsp;Weekly &amp; longer 97% (65 of 67), 2 overdue (2 never signed off)"
+         "text": "<b>CA</b>: Weekly &amp; longer 100% (20 of 20)<br><b>PA</b>: Weekly &amp; longer 100% (22 of 22)<br><b>MX</b>: Daily &amp; every shift 0% (0 of 17), 17 overdue<br>&nbsp;&nbsp;&nbsp;Weekly &amp; longer 97% (65 of 67), 2 overdue (2 never signed off)"
         }
        },
        {
