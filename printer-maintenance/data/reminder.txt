@@ -1,16 +1,13 @@
-*Previous 24 hrs maintenance: Fri Dec 4* (from Durst Analytics)
+*Previous 24 hrs maintenance: Sun Dec 6* (from Durst Analytics)
 
 *CA*
-• P5 Tex - CA: Purged 11:58, 45 hrs after the last one; Purge 11:58, after work started at 09:00
+• Nothing put off or open
 
 *PA*
-• P5-350 - PA: Nozzle check 16:13, after work started at 10:00
+• Nothing put off or open
 
 *MX*
-• Rhotex 325-1 - MX: Still open: Inspect Print Plane (asked since Dec 2), Dust/Air Filter Inspect (asked since Dec 2), Stretch Roller Inspect (asked since Dec 2), Aerosol Filter Inspect (asked since Dec 2), Guiding Rail Oiling (asked since Dec 2), Water Level Cooling Unit Inspect (asked since Dec 2)
-• Rhotex 325-2 - MX: Purged 11:13, 28 hrs after the last one
-• P5-350 - MX: Purged 15:58, 33 hrs after the last one; No purge before work at 06:00 (purged 15:58)
-• P5 Tex-1 - MX: Purge 06:44, after work started at 03:00
+• Rhotex 325-1 - MX: Still open: Inspect Print Plane (asked since Dec 2), Guiding Rail Oiling (asked since Dec 2), Stretch Roller Inspect (asked since Dec 2), Dust/Air Filter Inspect (asked since Dec 2), Water Level Cooling Unit Inspect (asked since Dec 2), Aerosol Filter Inspect (asked since Dec 2)
 
 Details and close-out: https://equipflow-lemon.vercel.app/printer-maintenance/
 
