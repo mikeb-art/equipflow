@@ -1,17 +1,22 @@
-*Previous 24 hrs maintenance: Sun Dec 6* (from Durst Analytics)
+*No purge in 24 hrs on Mon Dec 7*
+*CA* <users/112042970564499422793>: P5 Tex (last purge Dec 4 12:00)
+
+*Previous 24 hrs maintenance: Mon Dec 7* (from Durst Analytics)
 
 *CA*
-• Nothing put off or open
+• P5 Tex - CA: Over 24 hrs without a purge (last one Dec 4 12:00)
 
 *PA*
 • Nothing put off or open
 
 *MX*
-• Rhotex 325-1 - MX: Still open: Inspect Print Plane (asked since Dec 2), Guiding Rail Oiling (asked since Dec 2), Stretch Roller Inspect (asked since Dec 2), Dust/Air Filter Inspect (asked since Dec 2), Water Level Cooling Unit Inspect (asked since Dec 2), Aerosol Filter Inspect (asked since Dec 2)
+• Rhotex 325-1 - MX: Put off: Inspect Print Plane, Stretch Roller Inspect, Dust/Air Filter Inspect, Aerosol Filter Inspect, Guiding Rail Oiling, Water Level Cooling Unit Inspect
+• P5 Tex-1 - MX: Purged 06:35, 72 hrs after the last one
+• P5 Tex-2 - MX: Purged 07:50, 65 hrs after the last one
 
 Details and close-out: https://equipflow-lemon.vercel.app/printer-maintenance/
 
 *Other maintenance status this morning (Vutek and heat presses)*
 • CA: Weekly & longer 100% (20 of 20) · https://equipflow-lemon.vercel.app/maintenance/#CA
-• PA: Weekly & longer 41% (9 of 22), 13 overdue · https://equipflow-lemon.vercel.app/maintenance/#PA
+• PA: Weekly & longer 86% (19 of 22), 3 overdue · https://equipflow-lemon.vercel.app/maintenance/#PA
 • MX: Daily & every shift 100% (17 of 17) · Weekly & longer 97% (65 of 67), 2 overdue (2 never signed off) · https://equipflow-lemon.vercel.app/maintenance/#MX

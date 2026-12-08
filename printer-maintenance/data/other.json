@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-07",
+ "asof": "2026-12-08",
  "plants": {
   "CA": {
    "name": "California",
@@ -78,8 +78,8 @@
     {
      "name": "Monti 1",
      "serial": "SER # 2017370",
-     "ok": 5,
-     "over": 5,
+     "ok": 8,
+     "over": 2,
      "never": 0,
      "groups": {
       "daily": {
@@ -88,8 +88,8 @@
        "never": 0
       },
       "long": {
-       "ok": 5,
-       "over": 5,
+       "ok": 8,
+       "over": 2,
        "never": 0
       }
      },
@@ -103,21 +103,6 @@
        "Grease heated roller supports (left and right side)",
        "Weekly",
        "2026-11-25"
-      ],
-      [
-       "Clean filters inside all grates (filtered-air flow to electrical box)",
-       "Weekly",
-       "2026-11-25"
-      ],
-      [
-       "Clean resistance slip ring and brushes",
-       "Weekly",
-       "2026-11-25"
-      ],
-      [
-       "Clean fans for side panel cooling",
-       "Weekly",
-       "2026-11-25"
       ]
      ],
      "no_record": []
@@ -125,8 +110,8 @@
     {
      "name": "Monti 2",
      "serial": "SER # 2022314",
-     "ok": 4,
-     "over": 8,
+     "ok": 11,
+     "over": 1,
      "never": 0,
      "groups": {
       "daily": {
@@ -135,49 +120,14 @@
        "never": 0
       },
       "long": {
-       "ok": 4,
-       "over": 8,
+       "ok": 11,
+       "over": 1,
        "never": 0
       }
      },
      "overdue": [
       [
-       "Machine cleaning and general checks",
-       "Weekly",
-       "2026-11-25"
-      ],
-      [
-       "Safety checks \u2014 e-stops, hand-saving microcontacts, emergency stop handle, entry protection, air pressure on manometers, labels/signs, overall condition",
-       "Weekly",
-       "2026-11-25"
-      ],
-      [
-       "FRL (air filter-regulator-lubricator) check",
-       "Weekly",
-       "2026-11-25"
-      ],
-      [
-       "Clean filters inside grates of the lateral machine structure",
-       "Weekly",
-       "2026-11-25"
-      ],
-      [
        "Grease heated roller supports (left and right side)",
-       "Weekly",
-       "2026-11-25"
-      ],
-      [
-       "Clean electrical box grate filters",
-       "Weekly",
-       "2026-11-25"
-      ],
-      [
-       "Clean resistance slip ring and brushes",
-       "Weekly",
-       "2026-11-25"
-      ],
-      [
-       "Clean fans for side panel cooling",
        "Weekly",
        "2026-11-25"
       ]
@@ -185,12 +135,12 @@
      "no_record": []
     }
    ],
-   "ok": 9,
-   "over": 13,
+   "ok": 19,
+   "over": 3,
    "never": 0,
    "due": 22,
-   "overdue": 13,
-   "pct": 41,
+   "overdue": 3,
+   "pct": 86,
    "groups": {
     "daily": {
      "ok": 0,
@@ -201,12 +151,12 @@
      "pct": null
     },
     "long": {
-     "ok": 9,
-     "over": 13,
+     "ok": 19,
+     "over": 3,
      "never": 0,
      "due": 22,
-     "overdue": 13,
-     "pct": 41
+     "overdue": 3,
+     "pct": 86
     }
    }
   },
