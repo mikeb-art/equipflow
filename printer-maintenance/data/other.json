@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-11",
+ "asof": "2026-12-14",
  "plants": {
   "CA": {
    "name": "California",
@@ -130,8 +130,8 @@
     {
      "name": "Monti 1",
      "serial": "SER # 2017370",
-     "ok": 8,
-     "over": 2,
+     "ok": 10,
+     "over": 0,
      "never": 0,
      "groups": {
       "daily": {
@@ -140,30 +140,19 @@
        "never": 0
       },
       "long": {
-       "ok": 8,
-       "over": 2,
+       "ok": 10,
+       "over": 0,
        "never": 0
       }
      },
-     "overdue": [
-      [
-       "Grease bearing of the main printing roller",
-       "Weekly",
-       "2026-11-25"
-      ],
-      [
-       "Grease heated roller supports (left and right side)",
-       "Weekly",
-       "2026-11-25"
-      ]
-     ],
+     "overdue": [],
      "no_record": []
     },
     {
      "name": "Monti 2",
      "serial": "SER # 2022314",
-     "ok": 11,
-     "over": 1,
+     "ok": 12,
+     "over": 0,
      "never": 0,
      "groups": {
       "daily": {
@@ -172,27 +161,21 @@
        "never": 0
       },
       "long": {
-       "ok": 11,
-       "over": 1,
+       "ok": 12,
+       "over": 0,
        "never": 0
       }
      },
-     "overdue": [
-      [
-       "Grease heated roller supports (left and right side)",
-       "Weekly",
-       "2026-11-25"
-      ]
-     ],
+     "overdue": [],
      "no_record": []
     }
    ],
-   "ok": 19,
-   "over": 3,
+   "ok": 22,
+   "over": 0,
    "never": 0,
    "due": 22,
-   "overdue": 3,
-   "pct": 86,
+   "overdue": 0,
+   "pct": 100,
    "groups": {
     "daily": {
      "ok": 0,
@@ -203,12 +186,12 @@
      "pct": null
     },
     "long": {
-     "ok": 19,
-     "over": 3,
+     "ok": 22,
+     "over": 0,
      "never": 0,
      "due": 22,
-     "overdue": 3,
-     "pct": 86
+     "overdue": 0,
+     "pct": 100
     }
    }
   },
