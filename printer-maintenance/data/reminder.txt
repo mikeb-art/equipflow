@@ -1,18 +1,14 @@
-*No purge in 24 hrs on Tue Dec 15*
-*CA* <users/112042970564499422793>: P5 Tex (last purge Dec 14 14:36)
-*MX* <users/100639998660371440140>: Rhotex 325-2 (last purge Dec 11 08:44)
-
-*Previous 24 hrs maintenance: Tue Dec 15* (from Durst Analytics)
+*Previous 24 hrs maintenance: Wed Dec 16* (from Durst Analytics)
 
 *CA*
-• P5 Tex - CA: Over 24 hrs without a purge (last one Dec 14 14:36)
+• Rhotex 325 - CA: Purge 14:34, after work started at 07:00
+• P5 Tex - CA: Purged 15:28, 49 hrs after the last one; Purge 15:28, after work started at 09:00
 
 *PA*
-• P5-350 - PA: No nozzle check after startup at 10:00; Nozzle check 18:31 at startup (18:00)
+• Nothing put off or open
 
 *MX*
-• Rhotex 325-2 - MX: Over 24 hrs without a purge (last one Dec 11 08:44); Purge put off, no purge ran; Put off: Inspect Print Plane, Dust/Air Filter Inspect
-• P5-350 - MX: Purge 07:01, after work started at 00:00
+• Nothing put off or open
 
 Details and close-out: https://equipflow-lemon.vercel.app/printer-maintenance/
 
