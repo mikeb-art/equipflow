@@ -1,11 +1,11 @@
 {
- "text": "*No purge in 24 hrs on Thu Dec 17*\n*CA* <users/112042970564499422793>: P5 Tex (last purge Dec 16 15:28)",
+ "text": "*No purge in 24 hrs on Fri Dec 18*\n*PA* <users/106179057914934309628>: P5 Tex (last purge Dec 17 06:50)\n*MX* <users/100639998660371440140>: Rhotex 325-2 (last purge Dec 16 12:20)\ncc <users/112042970564499422793>",
  "cardsV2": [
   {
    "cardId": "printer-maintenance-daily",
    "card": {
     "header": {
-     "title": "Previous 24 hrs maintenance: Thu Dec 17",
+     "title": "Previous 24 hrs maintenance: Fri Dec 18",
      "subtitle": "From Durst Analytics and the Maintenance Log"
     },
     "sections": [
@@ -14,7 +14,7 @@
       "widgets": [
        {
         "image": {
-         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/printers-20261218135106.png",
+         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/printers-20261219135115.png",
          "altText": "Printer status yesterday: purge, nozzle check and put-off tasks per printer, green on time, amber late, red missed"
         }
        },
@@ -57,17 +57,17 @@
       "widgets": [
        {
         "textParagraph": {
-         "text": "<b>CA</b><br>\u2022 P5 Tex - CA: Over 24 hrs without a purge (last one Dec 16 15:28)"
+         "text": "<b>CA</b><br>\u2022 P5 Tex - CA: Purged 12:09, 45 hrs after the last one; Purge 12:09, after work started at 09:00"
         }
        },
        {
         "textParagraph": {
-         "text": "<b>PA</b><br>\u2022 Rhotex 325-1 - PA: Purged 14:18, 32 hrs after the last one; Purge 14:18, after work started at 08:00"
+         "text": "<b>PA</b><br>\u2022 P5 Tex - PA: Over 24 hrs without a purge (last one Dec 17 06:50)"
         }
        },
        {
         "textParagraph": {
-         "text": "<b>MX</b><br>\u2022 Rhotex 325-1 - MX: Purged 10:44, 28 hrs after the last one<br>\u2022 P5 Tex-2 - MX: No purge before work at 00:00 (purged 06:42)"
+         "text": "<b>MX</b><br>\u2022 Rhotex 325-1 - MX: Purged 12:28, 26 hrs after the last one; Purge 12:28, after work started at 07:00<br>\u2022 Rhotex 325-2 - MX: Over 24 hrs without a purge (last one Dec 16 12:20); Purge put off, no purge ran"
         }
        }
       ]
@@ -77,13 +77,13 @@
       "widgets": [
        {
         "image": {
-         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/other-20261218135106.png",
-         "altText": "Other maintenance up to date by location: CA weekly & longer 50%, PA weekly & longer 100%, MX daily & every shift 0%, weekly & longer 42%"
+         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/other-20261219135115.png",
+         "altText": "Other maintenance up to date by location: CA weekly & longer 50%, PA weekly & longer 64%, MX daily & every shift 0%, weekly & longer 42%"
         }
        },
        {
         "textParagraph": {
-         "text": "<b>CA</b>: Weekly &amp; longer 50% (10 of 20), 10 overdue<br><b>PA</b>: Weekly &amp; longer 100% (22 of 22)<br><b>MX</b>: Daily &amp; every shift 0% (0 of 17), 17 overdue<br>&nbsp;&nbsp;&nbsp;Weekly &amp; longer 42% (28 of 67), 39 overdue (2 never signed off)"
+         "text": "<b>CA</b>: Weekly &amp; longer 50% (10 of 20), 10 overdue<br><b>PA</b>: Weekly &amp; longer 64% (14 of 22), 8 overdue<br><b>MX</b>: Daily &amp; every shift 0% (0 of 17), 17 overdue<br>&nbsp;&nbsp;&nbsp;Weekly &amp; longer 42% (28 of 67), 39 overdue (2 never signed off)"
         }
        },
        {
