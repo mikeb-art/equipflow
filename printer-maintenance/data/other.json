@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-19",
+ "asof": "2026-12-21",
  "plants": {
   "CA": {
    "name": "California",
@@ -434,8 +434,8 @@
     {
      "name": "Vutek 3r",
      "serial": "SER # 9870418",
-     "ok": 8,
-     "over": 20,
+     "ok": 3,
+     "over": 25,
      "never": 2,
      "groups": {
       "daily": {
@@ -444,8 +444,8 @@
        "never": 0
       },
       "long": {
-       "ok": 8,
-       "over": 8,
+       "ok": 3,
+       "over": 13,
        "never": 2
       }
      },
@@ -549,6 +549,31 @@
        "Check the last-chance air and water filters",
        "Weekly",
        "2026-12-07"
+      ],
+      [
+       "Clean the vented exterior covers",
+       "Monthly",
+       "2026-11-19"
+      ],
+      [
+       "Vacuum the cable carrier and shelf",
+       "Monthly",
+       "2026-11-19"
+      ],
+      [
+       "Clean the three main exhaust vents",
+       "Monthly",
+       "2026-11-19"
+      ],
+      [
+       "Wipe the linear encoder strip",
+       "Monthly",
+       "2026-11-19"
+      ],
+      [
+       "Clean the carriage home sensor",
+       "Monthly",
+       "2026-11-19"
       ]
      ],
      "no_record": [
@@ -565,8 +590,8 @@
     {
      "name": "Klieverik",
      "serial": "SER # 891",
-     "ok": 7,
-     "over": 9,
+     "ok": 0,
+     "over": 16,
      "never": 0,
      "groups": {
       "daily": {
@@ -575,8 +600,8 @@
        "never": 0
       },
       "long": {
-       "ok": 7,
-       "over": 4,
+       "ok": 0,
+       "over": 11,
        "never": 0
       }
      },
@@ -625,17 +650,52 @@
        "Check condition of indicator components (air)",
        "Weekly",
        "2026-12-07"
+      ],
+      [
+       "Clean burnt grease from walls",
+       "Monthly",
+       "2026-11-19"
+      ],
+      [
+       "Clean grease from internal and external cabinets",
+       "Monthly",
+       "2026-11-19"
+      ],
+      [
+       "Check ventilation filters (replace if necessary)",
+       "Monthly",
+       "2026-11-19"
+      ],
+      [
+       "Clean exhaust grille",
+       "Monthly",
+       "2026-11-19"
+      ],
+      [
+       "Check chain tension",
+       "Monthly",
+       "2026-11-19"
+      ],
+      [
+       "Clean belt leveling sensors (felt)",
+       "Monthly",
+       "2026-11-19"
+      ],
+      [
+       "Grease bearings",
+       "Monthly",
+       "2026-11-19"
       ]
      ],
      "no_record": []
     }
    ],
-   "ok": 28,
-   "over": 54,
+   "ok": 16,
+   "over": 66,
    "never": 2,
    "due": 84,
-   "overdue": 56,
-   "pct": 33,
+   "overdue": 68,
+   "pct": 19,
    "groups": {
     "daily": {
      "ok": 0,
@@ -646,12 +706,12 @@
      "pct": 0
     },
     "long": {
-     "ok": 28,
-     "over": 37,
+     "ok": 16,
+     "over": 49,
      "never": 2,
      "due": 67,
-     "overdue": 39,
-     "pct": 42
+     "overdue": 51,
+     "pct": 24
     }
    }
   }
