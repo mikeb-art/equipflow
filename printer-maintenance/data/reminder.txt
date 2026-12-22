@@ -1,7 +1,10 @@
-*Previous 24 hrs maintenance: Sun Dec 20* (from Durst Analytics)
+*No purge in 24 hrs on Mon Dec 21*
+*CA* <users/112042970564499422793>: P5 Tex (last purge Dec 18 13:47)
+
+*Previous 24 hrs maintenance: Mon Dec 21* (from Durst Analytics)
 
 *CA*
-• Nothing put off or open
+• P5 Tex - CA: Over 24 hrs without a purge (last one Dec 18 13:47)
 
 *PA*
 • Nothing put off or open
@@ -14,4 +17,4 @@ Details and close-out: https://equipflow-lemon.vercel.app/printer-maintenance/
 *Other maintenance status this morning (Vutek and heat presses)*
 • CA: Weekly & longer 50% (10 of 20), 10 overdue · https://equipflow-lemon.vercel.app/maintenance/#CA
 • PA: Weekly & longer 64% (14 of 22), 8 overdue · https://equipflow-lemon.vercel.app/maintenance/#PA
-• MX: Daily & every shift 0% (0 of 17), 17 overdue · Weekly & longer 24% (16 of 67), 51 overdue (2 never signed off) · https://equipflow-lemon.vercel.app/maintenance/#MX
+• MX: Daily & every shift 0% (0 of 17), 17 overdue · Weekly & longer 12% (8 of 67), 59 overdue (2 never signed off) · https://equipflow-lemon.vercel.app/maintenance/#MX

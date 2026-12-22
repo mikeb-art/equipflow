@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-21",
+ "asof": "2026-12-22",
  "plants": {
   "CA": {
    "name": "California",
@@ -243,8 +243,8 @@
     {
      "name": "Monti 1",
      "serial": "SER # 2019197",
-     "ok": 4,
-     "over": 8,
+     "ok": 2,
+     "over": 10,
      "never": 0,
      "groups": {
       "daily": {
@@ -253,8 +253,8 @@
        "never": 0
       },
       "long": {
-       "ok": 4,
-       "over": 8,
+       "ok": 2,
+       "over": 10,
        "never": 0
       }
      },
@@ -298,6 +298,16 @@
        "Clean fans for side panel cooling",
        "Weekly",
        "2026-12-07"
+      ],
+      [
+       "Check felt tightening pneumatic cylinders",
+       "Monthly",
+       "2026-11-20"
+      ],
+      [
+       "Grease chains",
+       "Monthly",
+       "2026-11-20"
       ]
      ],
      "no_record": []
@@ -305,8 +315,8 @@
     {
      "name": "Monti 3",
      "serial": "SER # 2021393",
-     "ok": 4,
-     "over": 8,
+     "ok": 2,
+     "over": 10,
      "never": 0,
      "groups": {
       "daily": {
@@ -315,8 +325,8 @@
        "never": 0
       },
       "long": {
-       "ok": 4,
-       "over": 8,
+       "ok": 2,
+       "over": 10,
        "never": 0
       }
      },
@@ -360,6 +370,16 @@
        "Clean fans for side panel cooling",
        "Weekly",
        "2026-12-07"
+      ],
+      [
+       "Check felt tightening pneumatic cylinders",
+       "Monthly",
+       "2026-11-20"
+      ],
+      [
+       "Grease chains",
+       "Monthly",
+       "2026-11-20"
       ]
      ],
      "no_record": []
@@ -367,8 +387,8 @@
     {
      "name": "Monti 2",
      "serial": "SER # 2021144",
-     "ok": 5,
-     "over": 9,
+     "ok": 1,
+     "over": 13,
      "never": 0,
      "groups": {
       "daily": {
@@ -377,8 +397,8 @@
        "never": 0
       },
       "long": {
-       "ok": 5,
-       "over": 9,
+       "ok": 1,
+       "over": 13,
        "never": 0
       }
      },
@@ -427,6 +447,26 @@
        "Remove condensation from the air system filter tray (open outlet valve at bottom of tray)",
        "Weekly",
        "2026-12-07"
+      ],
+      [
+       "Check felt tightening pneumatic cylinders",
+       "Monthly",
+       "2026-11-20"
+      ],
+      [
+       "Clean and grease chains",
+       "Monthly",
+       "2026-11-20"
+      ],
+      [
+       "Grease bearings and supports",
+       "Monthly",
+       "2026-11-20"
+      ],
+      [
+       "Check greasing of felt guide, felt tightener and supplementary roller bearings",
+       "Monthly",
+       "2026-11-20"
       ]
      ],
      "no_record": []
@@ -690,12 +730,12 @@
      "no_record": []
     }
    ],
-   "ok": 16,
-   "over": 66,
+   "ok": 8,
+   "over": 74,
    "never": 2,
    "due": 84,
-   "overdue": 68,
-   "pct": 19,
+   "overdue": 76,
+   "pct": 10,
    "groups": {
     "daily": {
      "ok": 0,
@@ -706,12 +746,12 @@
      "pct": 0
     },
     "long": {
-     "ok": 16,
-     "over": 49,
+     "ok": 8,
+     "over": 57,
      "never": 2,
      "due": 67,
-     "overdue": 51,
-     "pct": 24
+     "overdue": 59,
+     "pct": 12
     }
    }
   }

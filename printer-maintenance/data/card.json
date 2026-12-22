@@ -1,10 +1,11 @@
 {
+ "text": "*No purge in 24 hrs on Mon Dec 21*\n*CA* <users/112042970564499422793>: P5 Tex (last purge Dec 18 13:47)",
  "cardsV2": [
   {
    "cardId": "printer-maintenance-daily",
    "card": {
     "header": {
-     "title": "Previous 24 hrs maintenance: Sun Dec 20",
+     "title": "Previous 24 hrs maintenance: Mon Dec 21",
      "subtitle": "From Durst Analytics and the Maintenance Log"
     },
     "sections": [
@@ -13,7 +14,7 @@
       "widgets": [
        {
         "image": {
-         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/printers-20261221135432.png",
+         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/printers-20261222135059.png",
          "altText": "Printer status yesterday: purge, nozzle check and put-off tasks per printer, green on time, amber late, red missed"
         }
        },
@@ -56,7 +57,7 @@
       "widgets": [
        {
         "textParagraph": {
-         "text": "<b>CA</b><br>\u2022 Nothing put off or open"
+         "text": "<b>CA</b><br>\u2022 P5 Tex - CA: Over 24 hrs without a purge (last one Dec 18 13:47)"
         }
        },
        {
@@ -76,13 +77,13 @@
       "widgets": [
        {
         "image": {
-         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/other-20261221135432.png",
-         "altText": "Other maintenance up to date by location: CA weekly & longer 50%, PA weekly & longer 64%, MX daily & every shift 0%, weekly & longer 24%"
+         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/other-20261222135059.png",
+         "altText": "Other maintenance up to date by location: CA weekly & longer 50%, PA weekly & longer 64%, MX daily & every shift 0%, weekly & longer 12%"
         }
        },
        {
         "textParagraph": {
-         "text": "<b>CA</b>: Weekly &amp; longer 50% (10 of 20), 10 overdue<br><b>PA</b>: Weekly &amp; longer 64% (14 of 22), 8 overdue<br><b>MX</b>: Daily &amp; every shift 0% (0 of 17), 17 overdue<br>&nbsp;&nbsp;&nbsp;Weekly &amp; longer 24% (16 of 67), 51 overdue (2 never signed off)"
+         "text": "<b>CA</b>: Weekly &amp; longer 50% (10 of 20), 10 overdue<br><b>PA</b>: Weekly &amp; longer 64% (14 of 22), 8 overdue<br><b>MX</b>: Daily &amp; every shift 0% (0 of 17), 17 overdue<br>&nbsp;&nbsp;&nbsp;Weekly &amp; longer 12% (8 of 67), 59 overdue (2 never signed off)"
         }
        },
        {
