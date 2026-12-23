@@ -1,16 +1,13 @@
-*No purge in 24 hrs on Mon Dec 21*
-*CA* <users/112042970564499422793>: P5 Tex (last purge Dec 18 13:47)
-
-*Previous 24 hrs maintenance: Mon Dec 21* (from Durst Analytics)
+*Previous 24 hrs maintenance: Tue Dec 22* (from Durst Analytics)
 
 *CA*
-• P5 Tex - CA: Over 24 hrs without a purge (last one Dec 18 13:47)
+• Nothing put off or open
 
 *PA*
-• Nothing put off or open
+• P5-350 - PA: Over 24 hrs without a nozzle check (last one Dec 21 07:26); No nozzle check after startup at 10:00
 
 *MX*
-• Nothing put off or open
+• P5 Tex-1 - MX: Purge 06:06, after work started at 02:00
 
 Details and close-out: https://equipflow-lemon.vercel.app/printer-maintenance/
 
