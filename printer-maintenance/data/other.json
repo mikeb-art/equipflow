@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-23",
+ "asof": "2026-12-24",
  "plants": {
   "CA": {
    "name": "California",
@@ -130,8 +130,8 @@
     {
      "name": "Monti 1",
      "serial": "SER # 2017370",
-     "ok": 7,
-     "over": 3,
+     "ok": 5,
+     "over": 5,
      "never": 0,
      "groups": {
       "daily": {
@@ -140,12 +140,22 @@
        "never": 0
       },
       "long": {
-       "ok": 7,
-       "over": 3,
+       "ok": 5,
+       "over": 5,
        "never": 0
       }
      },
      "overdue": [
+      [
+       "Grease bearing of the main printing roller",
+       "Weekly",
+       "2026-12-16"
+      ],
+      [
+       "Grease heated roller supports (left and right side)",
+       "Weekly",
+       "2026-12-16"
+      ],
       [
        "Clean filters inside all grates (filtered-air flow to electrical box)",
        "Weekly",
@@ -167,8 +177,8 @@
     {
      "name": "Monti 2",
      "serial": "SER # 2022314",
-     "ok": 7,
-     "over": 5,
+     "ok": 4,
+     "over": 8,
      "never": 0,
      "groups": {
       "daily": {
@@ -177,12 +187,22 @@
        "never": 0
       },
       "long": {
-       "ok": 7,
-       "over": 5,
+       "ok": 4,
+       "over": 8,
        "never": 0
       }
      },
      "overdue": [
+      [
+       "Machine cleaning and general checks",
+       "Weekly",
+       "2026-12-16"
+      ],
+      [
+       "Safety checks \u2014 e-stops, hand-saving microcontacts, emergency stop handle, entry protection, air pressure on manometers, labels/signs, overall condition",
+       "Weekly",
+       "2026-12-16"
+      ],
       [
        "FRL (air filter-regulator-lubricator) check",
        "Weekly",
@@ -192,6 +212,11 @@
        "Clean filters inside grates of the lateral machine structure",
        "Weekly",
        "2026-12-11"
+      ],
+      [
+       "Grease heated roller supports (left and right side)",
+       "Weekly",
+       "2026-12-16"
       ],
       [
        "Clean electrical box grate filters",
@@ -212,12 +237,12 @@
      "no_record": []
     }
    ],
-   "ok": 14,
-   "over": 8,
+   "ok": 9,
+   "over": 13,
    "never": 0,
    "due": 22,
-   "overdue": 8,
-   "pct": 64,
+   "overdue": 13,
+   "pct": 41,
    "groups": {
     "daily": {
      "ok": 0,
@@ -228,12 +253,12 @@
      "pct": null
     },
     "long": {
-     "ok": 14,
-     "over": 8,
+     "ok": 9,
+     "over": 13,
      "never": 0,
      "due": 22,
-     "overdue": 8,
-     "pct": 64
+     "overdue": 13,
+     "pct": 41
     }
    }
   },
