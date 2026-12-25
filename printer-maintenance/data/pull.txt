@@ -1,4 +1,4 @@
-D=2026-12-22|2026-12-25|2026-12-25T13:51:17.886Z
+D=2026-12-22|2026-12-25|2026-12-25T20:21:04.197Z
 T=Inspect Print Plane;Dust/Air Filter Inspect;Guiding Rail Oiling;Maintenance Purge;Test pattern printed;Stretch Roller Inspect;Aerosol Filter Inspect;Change Stretch Rollers;Purge cycle run;Roller Inspect;Water Level Cooling Unit Inspect
 P2|294130=2026-12-22:0d1.1d2.2d1 2026-12-23:0d1.3w3.4a3 2026-12-24:0d1.4a1
 P3|298127=2026-12-22:0d1.3w1.4a1.2d1 2026-12-23:0d1.3w1.4a1 2026-12-24:0d1.3w4.4a1
