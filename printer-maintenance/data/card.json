@@ -4,7 +4,7 @@
    "cardId": "printer-maintenance-daily",
    "card": {
     "header": {
-     "title": "Previous 24 hrs maintenance: Thu Dec 24",
+     "title": "Previous 24 hrs maintenance: Fri Dec 25",
      "subtitle": "From Durst Analytics and the Maintenance Log"
     },
     "sections": [
@@ -13,7 +13,7 @@
       "widgets": [
        {
         "image": {
-         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/printers-20261225135117.png",
+         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/printers-20261226135111.png",
          "altText": "Printer status yesterday: purge, nozzle check and put-off tasks per printer, green on time, amber late, red missed"
         }
        },
@@ -61,7 +61,7 @@
        },
        {
         "textParagraph": {
-         "text": "<b>PA</b><br>\u2022 P5 Tex - PA: Put off: Inspect Print Plane, Stretch Roller Inspect"
+         "text": "<b>PA</b><br>\u2022 P5 Tex - PA: Still open: Inspect Print Plane (asked since Dec 24), Stretch Roller Inspect (asked since Dec 24)"
         }
        },
        {
@@ -76,7 +76,7 @@
       "widgets": [
        {
         "image": {
-         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/other-20261225135117.png",
+         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/other-20261226135111.png",
          "altText": "Other maintenance up to date by location: CA weekly & longer 50%, PA weekly & longer 41%, MX daily & every shift 0%, weekly & longer 12%"
         }
        },
