@@ -1,17 +1,15 @@
-*No purge in 24 hrs on Wed Dec 30*
-*PA* <users/106179057914934309628>: Rhotex 325-1 (last purge Dec 29 10:48)
-cc <users/112042970564499422793>
-
-*Previous 24 hrs maintenance: Wed Dec 30* (from Durst Analytics)
+*Previous 24 hrs maintenance: Thu Dec 31* (from Durst Analytics)
 
 *CA*
-• Rhotex 325 - CA: Put off: Change Stretch Rollers
+• Rhotex 325 - CA: No purge before work at 07:00
+• P5 Tex - CA: No purge before work at 08:00
 
 *PA*
-• Rhotex 325-1 - PA: Over 24 hrs without a purge (last one Dec 29 10:48); Purge put off, no purge ran
+• Nothing put off or open
 
 *MX*
-• Rhotex 325-2 - MX: Purge put off, no purge ran; Put off: Inspect Print Plane, Stretch Roller Inspect
+• Rhotex 325-2 - MX: Still open: Inspect Print Plane (asked since Dec 30), Stretch Roller Inspect (asked since Dec 30)
+• P5-350 - MX: Purge put off, no purge ran
 
 Details and close-out: https://equipflow-lemon.vercel.app/printer-maintenance/
 
