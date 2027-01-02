@@ -1,15 +1,13 @@
-*Previous 24 hrs maintenance: Thu Dec 31* (from Durst Analytics)
+*Previous 24 hrs maintenance: Fri Jan 1* (from Durst Analytics)
 
 *CA*
-• Rhotex 325 - CA: No purge before work at 07:00
-• P5 Tex - CA: No purge before work at 08:00
+• Nothing put off or open
 
 *PA*
 • Nothing put off or open
 
 *MX*
 • Rhotex 325-2 - MX: Still open: Inspect Print Plane (asked since Dec 30), Stretch Roller Inspect (asked since Dec 30)
-• P5-350 - MX: Purge put off, no purge ran
 
 Details and close-out: https://equipflow-lemon.vercel.app/printer-maintenance/
 

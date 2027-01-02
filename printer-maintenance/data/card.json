@@ -4,7 +4,7 @@
    "cardId": "printer-maintenance-daily",
    "card": {
     "header": {
-     "title": "Previous 24 hrs maintenance: Thu Dec 31",
+     "title": "Previous 24 hrs maintenance: Fri Jan 1",
      "subtitle": "From Durst Analytics and the Maintenance Log"
     },
     "sections": [
@@ -13,7 +13,7 @@
       "widgets": [
        {
         "image": {
-         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/printers-20270101135119.png",
+         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/printers-20270102135107.png",
          "altText": "Printer status yesterday: purge, nozzle check and put-off tasks per printer, green on time, amber late, red missed"
         }
        },
@@ -56,7 +56,7 @@
       "widgets": [
        {
         "textParagraph": {
-         "text": "<b>CA</b><br>\u2022 Rhotex 325 - CA: No purge before work at 07:00<br>\u2022 P5 Tex - CA: No purge before work at 08:00"
+         "text": "<b>CA</b><br>\u2022 Nothing put off or open"
         }
        },
        {
@@ -66,7 +66,7 @@
        },
        {
         "textParagraph": {
-         "text": "<b>MX</b><br>\u2022 Rhotex 325-2 - MX: Still open: Inspect Print Plane (asked since Dec 30), Stretch Roller Inspect (asked since Dec 30)<br>\u2022 P5-350 - MX: Purge put off, no purge ran"
+         "text": "<b>MX</b><br>\u2022 Rhotex 325-2 - MX: Still open: Inspect Print Plane (asked since Dec 30), Stretch Roller Inspect (asked since Dec 30)"
         }
        }
       ]
@@ -76,7 +76,7 @@
       "widgets": [
        {
         "image": {
-         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/other-20270101135119.png",
+         "imageUrl": "https://equipflow-lemon.vercel.app/printer-maintenance/data/charts/other-20270102135107.png",
          "altText": "Other maintenance up to date by location: CA weekly & longer 50%, PA weekly & longer 100%, MX daily & every shift 0%, weekly & longer 97%"
         }
        },
